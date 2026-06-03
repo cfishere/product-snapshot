@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+dev.db
+public/uploads/
+dist/
+package-lock.json
+npm-debug.log
+.DS_Store
+node_modules
